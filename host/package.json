@@ -32,6 +32,9 @@
   "dependencies": {
     "@deepseek-ai/schemastery": "^3.18.1"
   },
+  "publishConfig": {
+    "access": "public"
+  },
   "license": "MIT",
   "repository": {
     "type": "git",
