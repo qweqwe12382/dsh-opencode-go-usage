@@ -1,0 +1,10 @@
+# The dsh-opencode-go-usage bundle patch: one insert mounting the
+# model-facing OpenCode Go quota tool over whatever profile layer carries the
+# tools row. The tool reads the API key through the credentials seam at call
+# time, so this layer carries no key or endpoint configuration; every
+# deployment knob lives in the plugin's own Config defaults and can be
+# overridden by the user's cordis.patch.yml (id-targeted config replacement).
+
+- insert:
+    - id: opencode-go-usage
+      name: '@deepseek-ai/dsh-opencode-go-usage'

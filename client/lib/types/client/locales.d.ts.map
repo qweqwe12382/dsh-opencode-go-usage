@@ -1,0 +1,1 @@
+{"version":3,"file":"locales.d.ts","sourceRoot":"","sources":["../../../src/client/locales.ts"],"names":[],"mappings":"AAAA,gDAAgD;AAEhD,iDAAiD;AACjD,eAAO,MAAM,EAAE,oBAAoB,CAAA;AAEnC,mEAAmE;AACnE,eAAO,MAAM,EAAE;;;;;;;;;;;;;;CAcL,CAAA;AAEV,wEAAwE;AACxE,eAAO,MAAM,EAAE,EAAE,MAAM,CAAC,QAAQ,EAAE,MAAM,CAcvC,CAAA;AAED,iFAAiF;AACjF,MAAM,MAAM,QAAQ,GAAG,MAAM,OAAO,EAAE,CAAA"}
